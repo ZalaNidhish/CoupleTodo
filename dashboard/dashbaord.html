@@ -1,67 +1,146 @@
-<!doctype html>
+<!DOCTYPE html>
 <html lang="en">
-  <head>
-    <meta charset="UTF-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>CoupleTodo Dashboard</title>
-    <link rel="stylesheet" href="./dashbaord.css" />
-  </head>
-  <body>
-    <header>
-      <h2>❤️ CoupleTodo</h2>
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dashboard - CoupleTodo</title>
+    <link rel="stylesheet" href="dashboard.css">
+</head>
+<body>
 
-      <a href="../auth/logout.php" class="logout-btn"> Logout </a>
-    </header>
+<div class="container">
 
-    <div class="container">
-      <section class="welcome-card">
-        <h1>Hello, Nidhish 👋</h1>
+    <!-- Sidebar -->
 
-        <p>Connected with <strong>Khushu</strong></p>
+    <aside class="sidebar">
 
-        <span class="status"> 🟢 Khushu is free after 7 PM </span>
-      </section>
+        <h2>💖 CoupleTodo</h2>
 
-      <div class="grid">
-        <section class="card">
-          <div class="card-header">
-            <h2>📋 My Tasks</h2>
+        <div class="user-card">
+            <h3>Khushi</h3>
+            <p>Connected with: Not Connected</p>
+        </div>
 
-            <a href="#" class="add-btn"> + Add Task </a>
-          </div>
+        <button class="invite-btn">
+            Generate Invite Code
+        </button>
 
-          <div class="task completed">✓ Complete MERN Project</div>
+        <div class="code-box">
+            CPD-X7K92A
+        </div>
 
-          <div class="task">Study DSA</div>
+        <div class="join-box">
 
-          <div class="task">Build CoupleTodo</div>
-        </section>
+            <input
+                type="text"
+                placeholder="Enter Invite Code">
 
-        <section class="card">
-          <div class="card-header">
-            <h2>📋 Khushu's Tasks</h2>
+            <button>
+                Join Partner
+            </button>
 
-            <a href="#" class="add-btn"> + Add Task </a>
-          </div>
+        </div>
 
-          <div class="task completed">✓ Grocery Shopping</div>
+    </aside>
 
-          <div class="task">Gym Session</div>
+    <!-- Main Content -->
 
-          <div class="task">Finish Assignment</div>
-        </section>
-      </div>
+    <main class="main-content">
 
-      <section class="card activity">
-        <h2>🔔 Recent Activity</h2>
+        <div class="top-bar">
 
-        <ul>
-          <li>Nidhish completed MERN Project</li>
-          <li>Khushu completed Grocery Shopping</li>
-          <li>Khushu added Finish Assignment</li>
-          <li>Nidhish added CoupleTodo</li>
-        </ul>
-      </section>
-    </div>
-  </body>
+            <h1>Shared Tasks</h1>
+
+            <button class="logout-btn">
+                Logout
+            </button>
+
+        </div>
+
+        <!-- Add Task -->
+
+        <div class="task-form">
+
+            <input
+                type="text"
+                placeholder="Task Name">
+
+            <input
+                type="datetime-local">
+
+            <button>
+                Add Task
+            </button>
+
+        </div>
+
+        <!-- Task Lists -->
+
+        <div class="task-grid">
+
+            <!-- Partner -->
+
+            <div class="task-card">
+
+                <h2>Nidhish's Tasks</h2>
+
+                <div class="task">
+                    <div>
+                        <h4>Finish Project</h4>
+                        <small>Today 6:00 PM</small>
+                    </div>
+
+                    <button class="delete-btn">
+                        ✕
+                    </button>
+                </div>
+
+                <div class="task">
+                    <div>
+                        <h4>Study DSA</h4>
+                    </div>
+
+                    <button class="delete-btn">
+                        ✕
+                    </button>
+                </div>
+
+            </div>
+
+            <!-- User -->
+
+            <div class="task-card">
+
+                <h2>Khushi's Tasks</h2>
+
+                <div class="task">
+                    <div>
+                        <h4>Gym Session</h4>
+                        <small>7 PM</small>
+                    </div>
+
+                    <button class="delete-btn">
+                        ✕
+                    </button>
+                </div>
+
+                <div class="task completed">
+                    <div>
+                        <h4>Leetcode</h4>
+                    </div>
+
+                    <button class="delete-btn">
+                        ✕
+                    </button>
+                </div>
+
+            </div>
+
+        </div>
+
+    </main>
+
+</div>
+
+</body>
 </html>
