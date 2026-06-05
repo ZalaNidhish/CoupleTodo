@@ -8,9 +8,10 @@ if ($_SERVER['REQUEST_METHOD'] === 'POST') {
     $username = $_POST['username'];
     $password = $_POST['password'];
     $confirm_password = $_POST['confirm_password'];
+    $partner_username = $_POST['partner_username'];
 
     // Basic validation
-    if (empty($username) || empty($password) || empty($confirm_password)) {
+    if (empty($username) || empty($password) || empty($confirm_password) || empty($partner_username)) {
           $_SESSION['toast'] = [
             'type' => 'fail',
             'message' => 'Invalid data'
