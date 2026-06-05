@@ -13,7 +13,7 @@
             ❤️ CoupleTodo
         </div>
 
-        <a href="#" class="login-btn">Login</a>
+        <a href="./login/login.html" class="login-btn">Login</a>
     </nav>
 
     <section class="hero">
@@ -33,7 +33,7 @@
             </p>
 
             <div class="buttons">
-                <a href="#" class="primary-btn">Get Started</a>
+                <a href="./login/login.html" class="primary-btn">Get Started</a>
                 <a href="#" class="secondary-btn">Learn More</a>
             </div>
         </div>
