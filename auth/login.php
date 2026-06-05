@@ -1,5 +1,5 @@
 <?php
-include './config/connection.php';
+include '../config/connection.php';
 session_start();
 
 
@@ -23,7 +23,7 @@ if ($_SERVER['REQUEST_METHOD'] === 'POST') {
     $result = mysqli_query($conn, $sql);
     $user = mysqli_fetch_assoc($result);
 
-
+    
     if (mysqli_num_rows($result) === 1 && password_verify($password, $user['password'])) {
 
         $_SESSION['username'] = $user['username'];
@@ -34,7 +34,7 @@ if ($_SERVER['REQUEST_METHOD'] === 'POST') {
             'message' => 'login successfull'
         ];
 
-        header('Location: ../dashboard.php');
+        header('Location: ../dashbaord/dashbaord.html');
         exit();
 
     } else {
